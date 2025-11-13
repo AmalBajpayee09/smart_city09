@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-Driven Waste Management for Cleaner Cities</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="presentation-container">
+        <!-- Navigation -->
+        <nav class="presentation-nav">
+            <button class="nav-btn nav-prev" id="prevBtn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+            </button>
+            
+            <div class="slide-indicators" id="slideIndicators"></div>
+            
+            <button class="nav-btn nav-next" id="nextBtn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+            </button>
+        </nav>
+
+        <!-- Slides Container -->
+        <div class="slides-wrapper">
+            <div class="slides-container" id="slidesContainer">
+                
+                <!-- Slide 1: Title -->
+                <div class="slide active" data-slide="1">
+                    <div class="slide-bg slide-bg-title"></div>
+                    <div class="slide-content">
+                        <div class="title-slide">
+                            <div class="title-icons">
+                                <span class="icon">🏙️</span>
+                                <span class="icon">♻️</span>
+                                <span class="icon">🤖</span>
+                                <span class="icon">🌿</span>
+                            </div>
+                            <h1 class="main-title">AI-Driven Waste Management</h1>
+                            <h2 class="main-subtitle">for Cleaner Cities</h2>
+                            <p class="title-description">Smart Crowdsourced Platform for Municipal Waste Collection</p>
+                            <div class="title-features">
+                                <div class="feature">
+                                    <span class="feature-icon">📱</span>
+                                    <span>Innovative citizen-driven solution</span>
+                                </div>
+                                <div class="feature">
+                                    <span class="feature-icon">🤖</span>
+                                    <span>AI-powered waste classification</span>
+                                </div>
+                                <div class="feature">
+                                    <span class="feature-icon">📊</span>
+                                    <span>Real-time municipal integration</span>
+                                </div>
+                                <div class="feature">
+                                    <span class="feature-icon">🚛</span>
+                                    <span>Efficient vehicle allocation</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2: Problem Statement -->
+                <div class="slide" data-slide="2">
+                    <div class="slide-bg slide-bg-problem"></div>
+                    <div class="slide-content">
+                        <div class="content-slide">
+                            <h1 class="slide-title">Problem Statement</h1>
+                            <h2 class="slide-subtitle">Current Challenges in Urban Waste Management</h2>
+                            <div class="problem-grid">
+                                <div class="problem-item">
+                                    <span class="problem-icon">🏗️</span>
+                                    <h3>Waste Accumulation</h3>
+                                    <p>Urban India faces massive uncollected waste accumulation</p>
+                                </div>
+                                <div class="problem-item">
+                                    <span class="problem-icon">🚯</span>
+                                    <h3>Illegal Dumping</h3>
+                                    <p>Illegal dumping sites scattered across cities</p>
+                                </div>
+                                <div class="problem-item">
+                                    <span class="problem-icon">📈</span>
+                                    <h3>Tracking Gaps</h3>
+                                    <p>C&D waste tracking and monitoring gaps</p>
+                                </div>
+                                <div class="problem-item">
+                                    <span class="problem-icon">👁️</span>
+                                    <h3>No Real-time Data</h3>
+                                    <p>Municipalities lack real-time visibility</p>
+                                </div>
+                                <div class="problem-item">
+                                    <span class="problem-icon">⚡</span>
+                                    <h3>Poor Allocation</h3>
+                                    <p>Inefficient resource allocation</p>
+                                </div>
+                                <div class="problem-item">
+                                    <span class="problem-icon">⚠️</span>
+                                    <h3>Health Risks</h3>
+                                    <p>Environmental and health risks increasing</p>
+                                </div>
+                            </div>
+                            <div class="stat-highlight">
+                                <span class="stat-number">62 million MT</span>
+                                <span class="stat-label">Annual waste generated in India</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 3: Proposed Solution -->
+                <div class="slide" data-slide="3">
+                    <div class="slide-bg slide-bg-solution"></div>
+                    <div class="slide-content">
+                        <div class="content-slide">
+                            <h1 class="slide-title">Proposed Solution</h1>
+                            <h2 class="slide-subtitle">Comprehensive AI-Powered Waste Management Platform</h2>
+                            <div class="solution-grid">
+                                <div class="solution-item">
+                                    <span class="solution-icon">📱</span>
+                                    <h3>Citizen Engagement</h3>
+                                    <p>Citizen participation through mobile/web portal</p>
+                                </div>
+                                <div class="solution-item">
+                                    <span class="solution-icon">🤖</span>
+                                    <h3>AI Classification</h3>
+                                    <p>AI-powered classification using computer vision</p>
+                                </div>
+                                <div class="solution-item">
+                                    <span class="solution-icon">📏</span>
+                                    <h3>Volume Estimation</h3>
+                                    <p>LiDAR-based volume estimation (IIT Madras inspired)</p>
+                                </div>
+                                <div class="solution-item">
+                                    <span class="solution-icon">📊</span>
+                                    <h3>Real-time Integration</h3>
+                                    <p>Real-time municipal dashboard integration</p>
+                                </div>
+                                <div class="solution-item">
+                                    <span class="solution-icon">🚛</span>
+                                    <h3>Vehicle Allocation</h3>
+                                    <p>Automated vehicle allocation system</p>
+                                </div>
+                                <div class="solution-item">
+                                    <span class="solution-icon">📍</span>
+                                    <h3>GPS Tracking</h3>
+                                    <p>GPS-enabled waste tracking</p>
+                                </div>
+                            </div>
+                            <div class="stat-highlight">
+                                <span class="stat-number">99.95%</span>
+                                <span class="stat-label">AI sorting accuracy rate</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 4: How It Works -->
+                <div class="slide" data-slide="4">
+                    <div class="slide-bg slide-bg-workflow"></div>
+                    <div class="slide-content">
+                        <div class="content-slide">
+                            <h1 class="slide-title">How It Works</h1>
+                            <h2 class="slide-subtitle">Seamless Workflow from Detection to Collection</h2>
+                            <div class="workflow-container">
+                                <div class="workflow-step">
+                                    <div class="step-number">1</div>
+                                    <div class="step-icon">📱</div>
+                                    <h3>Photo Upload</h3>
+                                    <p>Citizen uploads photo via app/web</p>
+                                </div>
+                                <div class="workflow-arrow">→</div>
+                                <div class="workflow-step">
+                                    <div class="step-number">2</div>
+                                    <div class="step-icon">🤖</div>
+                                    <h3>AI Classification</h3>
+                                    <p>AI classifies waste type (plastic, C&D, organic)</p>
+                                </div>
+                                <div class="workflow-arrow">→</div>
+                                <div class="workflow-step">
+                                    <div class="step-number">3</div>
+                                    <div class="step-icon">📏</div>
+                                    <h3>Volume Estimation</h3>
+                                    <p>LiDAR estimates volume/weight</p>
+                                </div>
+                                <div class="workflow-arrow">→</div>
+                                <div class="workflow-step">
+                                    <div class="step-number">4</div>
+                                    <div class="step-icon">📊</div>
+                                    <h3>Dashboard Alert</h3>
+                                    <p>Data sent to Municipal Corporation dashboard</p>
+                                </div>
+                                <div class="workflow-arrow">→</div>
+                                <div class="workflow-step">
+                                    <div class="step-number">5</div>
+                                    <div class="step-icon">🚛</div>
+                                    <h3>Vehicle Assignment</h3>
+                                    <p>System assigns optimal vehicle</p>
+                                </div>
+                                <div class="workflow-arrow">→</div>
+                                <div class="workflow-step">
+                                    <div class="step-number">6</div>
+                                    <div class="step-icon">📍</div>
+                                    <h3>Real-time Pickup</h3>
+                                    <p>Real-time pickup and tracking</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 5: Technology Stack -->
+                <div class="slide" data-slide="5">
+                    <div class="slide-bg slide-bg-tech"></div>
+                    <div class="slide-content">
+                        <div class="content-slide">
+                            <h1 class="slide-title">Technology Stack</h1>
+                            <h2 class="slide-subtitle">Advanced AI and Smart City Integration</h2>
+                            <div class="tech-stack">
+                                <div class="tech-layer">
+                                    <h3>Mobile Layer</h3>
+                                    <div class="tech-items">
+                                        <div class="tech-item">
+                                            <span class="tech-icon">📱</span>
+                                            <span>Mobile App with GPS tagging</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="tech-layer">
+                                    <h3>AI Layer</h3>
+                                    <div class="tech-items">
+                                        <div class="tech-item">
+                                            <span class="tech-icon">🤖</span>
+                                            <span>AI Image Classification + Deep Learning</span>
+                                        </div>
+                                        <div class="tech-item">
+                                            <span class="tech-icon">📏</span>
+                                            <span>LiDAR-enabled volume estimation</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="tech-layer">
+                                    <h3>Dashboard Layer</h3>
+                                    <div class="tech-items">
+                                        <div class="tech-item">
+                                            <span class="tech-icon">☁️</span>
+                                            <span>Cloud Dashboard for Municipalities</span>
+                                        </div>
+                                        <div class="tech-item">
+                                            <span class="tech-icon">🚛</span>
+                                            <span>Automated Vehicle Allocation System</span>
+                                        </div>
+                                        <div class="tech-item">
+                                            <span class="tech-icon">📊</span>
+                                            <span>Real-time monitoring and analytics</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 6: Benefits -->
+                <div class="slide" data-slide="6">
+                    <div class="slide-bg slide-bg-benefits"></div>
+                    <div class="slide-content">
+                        <div class="content-slide">
+                            <h1 class="slide-title">Benefits</h1>
+                            <h2 class="slide-subtitle">Transforming Urban Waste Management</h2>
+                            <div class="benefits-grid">
+                                <div class="benefit-item">
+                                    <span class="benefit-icon">🌿</span>
+                                    <h3>Cleaner Environment</h3>
+                                    <p>Cleaner environment and reduced pollution</p>
+                                </div>
+                                <div class="benefit-item">
+                                    <span class="benefit-icon">💰</span>
+                                    <h3>Cost Savings</h3>
+                                    <p>Cost savings & optimized fleet usage</p>
+                                </div>
+                                <div class="benefit-item">
+                                    <span class="benefit-icon">👥</span>
+                                    <h3>Citizen Engagement</h3>
+                                    <p>Increased citizen engagement and awareness</p>
+                                </div>
+                                <div class="benefit-item">
+                                    <span class="benefit-icon">📊</span>
+                                    <h3>Data-Driven Decisions</h3>
+                                    <p>Data-driven municipal decision making</p>
+                                </div>
+                                <div class="benefit-item">
+                                    <span class="benefit-icon">📈</span>
+                                    <h3>Scalable Solution</h3>
+                                    <p>Scalable to all Smart Cities across India</p>
+                                </div>
+                                <div class="benefit-item">
+                                    <span class="benefit-icon">❤️</span>
+                                    <h3>Health Outcomes</h3>
+                                    <p>Improved public health outcomes</p>
+                                </div>
+                            </div>
+                            <div class="benefits-stats">
+                                <div class="stat-item">
+                                    <span class="stat-number">13.35%</span>
+                                    <span class="stat-label">Operational cost reduction</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-number">36.8%</span>
+                                    <span class="stat-label">Reduction in transportation distances</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 7: Pilot Plan -->
+                <div class="slide" data-slide="7">
+                    <div class="slide-bg slide-bg-pilot"></div>
+                    <div class="slide-content">
+                        <div class="content-slide">
+                            <h1 class="slide-title">Pilot Plan</h1>
+                            <h2 class="slide-subtitle">Strategic Implementation Roadmap</h2>
+                            <div class="pilot-timeline">
+                                <div class="phase-item">
+                                    <div class="phase-number">1</div>
+                                    <div class="phase-content">
+                                        <h3>Pilot Ward in Gwalior</h3>
+                                        <p>3 months implementation</p>
+                                        <ul>
+                                            <li>Continuous monitoring and optimization</li>
+                                            <li>Stakeholder training and adoption</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="phase-item">
+                                    <div class="phase-number">2</div>
+                                    <div class="phase-content">
+                                        <h3>City-wide Expansion</h3>
+                                        <p>6 months rollout</p>
+                                        <ul>
+                                            <li>Scale to entire Gwalior city</li>
+                                            <li>Performance metrics and reporting</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="phase-item">
+                                    <div class="phase-number">3</div>
+                                    <div class="phase-content">
+                                        <h3>Smart Cities Network</h3>
+                                        <p>12 months expansion</p>
+                                        <ul>
+                                            <li>Scale to other Smart Cities</li>
+                                            <li>Multi-city coordination platform</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="stat-highlight">
+                                <span class="stat-number">100+</span>
+                                <span class="stat-label">Smart Cities in India ready for deployment</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 8: Future Expansion -->
+                <div class="slide" data-slide="8">
+                    <div class="slide-bg slide-bg-future"></div>
+                    <div class="slide-content">
+                        <div class="content-slide">
+                            <h1 class="slide-title">Future Expansion</h1>
+                            <h2 class="slide-subtitle">Scaling and Innovation Opportunities</h2>
+                            <div class="future-grid">
+                                <div class="future-item">
+                                    <span class="future-icon">♻️</span>
+                                    <h3>Recycling Integration</h3>
+                                    <p>Integration with recycling facilities</p>
+                                </div>
+                                <div class="future-item">
+                                    <span class="future-icon">🎁</span>
+                                    <h3>Reward System</h3>
+                                    <p>Citizen reward system (points, coupons)</p>
+                                </div>
+                                <div class="future-item">
+                                    <span class="future-icon">🧠</span>
+                                    <h3>AI Upgrades</h3>
+                                    <p>AI upgrades for multi-type waste detection</p>
+                                </div>
+                                <div class="future-item">
+                                    <span class="future-icon">🤝</span>
+                                    <h3>Partnerships</h3>
+                                    <p>Private partnerships with NGOs/recyclers</p>
+                                </div>
+                                <div class="future-item">
+                                    <span class="future-icon">📡</span>
+                                    <h3>IoT Integration</h3>
+                                    <p>IoT sensor integration in bins</p>
+                                </div>
+                                <div class="future-item">
+                                    <span class="future-icon">🔗</span>
+                                    <h3>Blockchain Tracking</h3>
+                                    <p>Blockchain for waste tracking transparency</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 9: Impact & Closing -->
+                <div class="slide" data-slide="9">
+                    <div class="slide-bg slide-bg-impact"></div>
+                    <div class="slide-content">
+                        <div class="content-slide">
+                            <h1 class="slide-title">Impact</h1>
+                            <h2 class="slide-subtitle">Together for a Smarter, Cleaner Future</h2>
+                            <div class="impact-grid">
+                                <div class="impact-item">
+                                    <span class="impact-icon">🌿</span>
+                                    <h3>Cleaner Streets</h3>
+                                    <p>Cleaner streets & reduced health risks</p>
+                                </div>
+                                <div class="impact-item">
+                                    <span class="impact-icon">📊</span>
+                                    <h3>Data-Driven Operations</h3>
+                                    <p>Data-driven municipal operations</p>
+                                </div>
+                                <div class="impact-item">
+                                    <span class="impact-icon">♻️</span>
+                                    <h3>Sustainable Management</h3>
+                                    <p>Smart, sustainable waste management</p>
+                                </div>
+                                <div class="impact-item">
+                                    <span class="impact-icon">🤝</span>
+                                    <h3>Citizen Collaboration</h3>
+                                    <p>Active citizen-government collaboration</p>
+                                </div>
+                                <div class="impact-item">
+                                    <span class="impact-icon">🎯</span>
+                                    <h3>Sustainability Goals</h3>
+                                    <p>Environmental sustainability goals</p>
+                                </div>
+                                <div class="impact-item">
+                                    <span class="impact-icon">🏙️</span>
+                                    <h3>Smart City Transformation</h3>
+                                    <p>Smart city transformation</p>
+                                </div>
+                            </div>
+                            <div class="closing-cta">
+                                <h3>Ready to Transform Your City?</h3>
+                                <p>Join the revolution in smart waste management</p>
+                                <div class="cta-buttons">
+                                    <button class="btn btn--primary">Get Started</button>
+                                    <button class="btn btn--outline">Learn More</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
